@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -21,28 +21,28 @@
     <main class="llok-app">
         <header class="llok-header">
             <div class="llok-brand-block">
-                <h1 class="llok-main-title"><strong>LensKey Web:</strong> Unlock your <a href="https://en.wikipedia.org/wiki/Lenslok" target="_blank" rel="noopener">Lenslok</a> abandonware!</h1>
+                <h1 class="llok-main-title"><strong>LensKey Web:</strong> ¡Desbloqueá tu abandonware protegido por <a href="https://en.wikipedia.org/wiki/Lenslok" target="_blank" rel="noopener">Lenslok</a>!</h1>
             </div>
         </header>
 
         <div class="llok-workspace-grid">
             
-            <section class="llok-panel llok-panel-step1 active">
+            <section class="llok-panel llok-panel-paso1 active">
                 <header class="llok-panel-header">
                     <div class="llok-header-text">
-                        <h2 class="llok-panel-title">STEP 1: Game Selection</h2>
+                        <h2 class="llok-panel-title">PASO 1: Elegir programa</h2>
                     </div>
                 </header>
                 <div class="llok-panel-body">
                     <p class="llok-instructions-intro">
-                        LensKey Web is an online Lenslok™ decoder, based on the 
-						<a href="https://simonowen.com/spectrum/lenskey/">LensKey Windows app</a> by Simon Owen.
+                        LensKey Web es un decodificador online de Lenslok™, basado en la 
+                        <a href="https://simonowen.com/spectrum/lenskey/">aplicación LensKey para Windows</a> de Simon Owen.
                     </p>
                     <p class="llok-instructions-intro">
-                        It emulates the function of the plastic lens, unscrambling an on-screen pattern to reveal a 2 character security code.
+                        Emula la función de la lente plástica, descifrando un patrón en pantalla para revelar un código de seguridad de 2 caracteres.
                     </p>
                     <p class="llok-instructions-intro llok-label-highlight">
-                        Select the Lenslok-protected title to unlock:
+                        Seleccioná el título protegido por Lenslok a desbloquear:
                     </p>
                     
                     <div class="llok-radio-group">
@@ -62,7 +62,7 @@
             <section class="llok-panel" data-llok-panel="1">
                 <header class="llok-panel-header">
                     <div class="llok-header-text">
-                        <h2 class="llok-panel-title">STEP 2: Calibration</h2>
+                        <h2 class="llok-panel-title">PASO 2: Calibración</h2>
                     </div>
                     <div class="llok-viewer-wrapper" data-j0-show-when="image1:loaded">
                         <span class="llok-viewer-label">OK:</span>
@@ -71,43 +71,43 @@
                 </header>
                 
                 <div class="llok-panel-instructions" data-j0-enable-when="game:selected">
-                    <div style="display: none;" data-j0-show-when="os:mac">
+                    <div style="none;" data-j0-show-when="os:mac">
                         <div data-j0-hide-when="image1:loaded">
                             <div class="llok-method-selector-group">
-                                <label class="llok-label">Capture Method:</label>
+                                <label class="llok-label">Método de captura:</label>
                                 <select class="llok-select-secondary" data-j0-action="ui:mac-method-changed">
-                                    <option value="drop" selected>CAPTURE AND DROP (Creates File)</option>
-                                    <option value="paste">COPY AND PASTE (To Clipboard)</option>
+                                    <option value="drop" selected>CAPTURAR Y ARRASTRAR (Crea archivo)</option>
+                                    <option value="paste">COPIAR Y PEGAR (Al portapapeles)</option>
                                 </select>
                             </div>
                             <p class="llok-instructions" style="display: none;" data-j0-show-when="mac-method:drop">
-                                To capture the emulator window:<br>
-                                1. Press <code>⇧ ⌘ 4</code>.<br>
-                                2. Press the <code>Spacebar</code> (cursor becomes a camera icon).<br>
-                                3. Click the emulator window.<br>
-                                Drag the file from your Desktop here or click below to upload it.
+                                Para capturar la ventana del emulador:<br>
+                                1. Presioná <code>⇧ ⌘ 4</code>.<br>
+                                2. Presioná la <code>Barra espaciadora</code> (el cursor se convierte en cámara).<br>
+                                3. Haz clic en la ventana del emulador.<br>
+                                Arrastrá el archivo desde tu Escritorio aquí o hacé clic abajo para buscarlo.
                             </p>
                             <p class="llok-instructions" style="display: none;" data-j0-show-when="mac-method:paste">
-                                To copy the emulator window:<br>
-                                1. Press <code>⌃ ⇧ ⌘ 4</code>.<br>
-                                2. Press the <code>Spacebar</code> (cursor becomes a camera icon).<br>
-                                3. Click the emulator window.<br>
-                                Click the target box below, then paste the image (<code>⌘ V</code>).
+                                Para copiar la ventana del emulador:<br>
+                                1. Presioná <code>⌃ ⇧ ⌘ 4</code>.<br>
+                                2. Presioná la <code>Barra espaciadora</code> (el cursor se convierte en cámara).<br>
+                                3. Haz clic en la ventana del emulador.<br>
+                                Hacé clic en la caja de abajo para enfocarla y pegá la imagen (<code>⌘ V</code>).
                             </p>
                         </div>
                     </div>
 
-                    <div style="display: none;" data-j0-show-when="os:win">
+                    <div style="none;" data-j0-show-when="os:win">
                         <p class="llok-instructions" data-j0-hide-when="image1:loaded">
-                            To capture the emulator window: Click the emulator window to focus it, 
-                            then press <code>Alt+PrintScreen</code> to copy it to your clipboard. 
-                            Paste (<code>Ctrl+V</code>) or upload it below.
+                            Para capturar la ventana del emulador: Hacé clic en la ventana del emulador para enfocarla, 
+                            luego presioná <code>Alt+PrintScreen</code> para copiarla al portapapeles. 
+                            Pegá (<code>Ctrl+V</code>) o subila abajo.
                         </p>
                     </div>
 
                     <div class="llok-instructions-action-block" data-j0-show-when="image1:loaded">
                         <label class="llok-button llok-button-secondary">
-                            <span>Upload another image 1</span>
+                            <span>Subir otra imagen 1</span>
                             <input type="file" accept="image/*" class="llok-file-input" data-llok-hook="file-input-1-alt">
                         </label>
                     </div>
@@ -115,18 +115,18 @@
                 
                 <div class="llok-panel-body" data-llok-hook="dropzone-1" data-j0-enable-when="game:selected">
                     <label class="llok-dropzone" data-j0-hide-when="image1:loaded">
-                        <div style="display: none;" data-j0-show-when="os:mac">
-                            <span class="llok-dropzone-text" style="display: none;" data-j0-show-when="mac-method:drop">Click to browse or drop the screenshot file here</span>
-                            <span class="llok-dropzone-text" style="display: none;" data-j0-show-when="mac-method:paste">Click to activate, then paste (<code>⌘ V</code>)</span>
+                        <div style="none;" data-j0-show-when="os:mac">
+                            <span class="llok-dropzone-text" style="display: none;" data-j0-show-when="mac-method:drop">Hacé clic para buscar o arrastrá el archivo de captura acá</span>
+                            <span class="llok-dropzone-text" style="display: none;" data-j0-show-when="mac-method:paste">Hacé clic para activar, luego pegá (<code>⌘ V</code>)</span>
                         </div>
-                        <div style="display: none;" data-j0-show-when="os:win">
-                            <span class="llok-dropzone-text">Click to activate. Drop image 1 or paste (<code>Ctrl+V</code>)</span>
+                        <div style="none;" data-j0-show-when="os:win">
+                            <span class="llok-dropzone-text">Hacé clic para activar. Arrastrá la imagen 1 o pegá (<code>Ctrl+V</code>)</span>
                         </div>
                         <input type="file" accept="image/*" class="llok-file-input" data-llok-hook="file-input-1">
                     </label>
 
                     <div class="llok-workspace-area" data-j0-show-when="image1:loaded">
-                        <p class="llok-instructions llok-highlight">Drag a box. Left edge in the middle of the central line, drag right until "OK" is visible.</p>
+                        <p class="llok-instructions llok-highlight">Arrastrá un recuadro. El borde izquierdo en el medio de la línea central, arrastrá hacia la derecha hasta que "OK" sea visible.</p>
                         <div class="llok-canvas-container" data-llok-hook="container-1">
                             <canvas class="llok-source-canvas" data-llok-hook="canvas-1"></canvas>
                             <div class="llok-selection-box" data-llok-hook="box-1" data-j0-draggable data-j0-drag-axis="xy"></div>
@@ -138,43 +138,43 @@
             <section class="llok-panel" data-llok-panel="2" data-j0-enable-when="box:drawn">
                 <header class="llok-panel-header">
                     <div class="llok-header-text">
-                        <h2 class="llok-panel-title">STEP 3: Secret Code</h2>
+                        <h2 class="llok-panel-title">PASO 3: Código secreto</h2>
                     </div>
                     <div class="llok-viewer-wrapper" data-j0-show-when="image2:loaded">
-                        <span class="llok-viewer-label">Code:</span>
+                        <span class="llok-viewer-label">Código:</span>
                         <canvas class="llok-viewer-canvas" data-llok-hook="viewer-2"></canvas>
                     </div>
                 </header>
                 
                 <div class="llok-panel-instructions">
-                    <div style="display: none;" data-j0-show-when="os:mac">
+                    <div style="none;" data-j0-show-when="os:mac">
                         <div data-j0-hide-when="image2:loaded">
                             <p class="llok-instructions" style="display: none;" data-j0-show-when="mac-method:drop">
-                                To decode the code:<br>
-                                1. Press Enter in the emulator without moving its window.<br>
-                                2. Take another window screenshot (<code>⇧ ⌘ 4</code> → <code>Spacebar</code> → Click).<br>
-                                Drag the file from your Desktop here or click below to upload it.
+                                Para descifrar el código:<br>
+                                1. Presioná Enter en el emulador sin mover su ventana.<br>
+                                2. Tomá otra captura de la ventana (<code>⇧ ⌘ 4</code> → <code>Barra espaciadora</code> → Clic).<br>
+                                Arrastrá el nuevo archivo desde tu Escritorio aquí o hacé clic abajo para buscarlo.
                             </p>
                             <p class="llok-instructions" style="display: none;" data-j0-show-when="mac-method:paste">
-                                To decode the code:<br>
-                                1. Press Enter in the emulator without moving its window.<br>
-                                2. Copy the window again (<code>⌃ ⇧ ⌘ 4</code> → <code>Spacebar</code> → Click).<br>
-                                Click the target box below, then paste the image (<code>⌘ V</code>).
+                                Para descifrar el código:<br>
+                                1. Presioná Enter en el emulador sin mover su ventana.<br>
+                                2. Copiá la ventana de nuevo (<code>⌃ ⇧ ⌘ 4</code> → <code>Barra espaciadora</code> → Clic).<br>
+                                Hacé clic en la caja de abajo para enfocarla y pegá la imagen (<code>⌘ V</code>).
                             </p>
                         </div>
                     </div>
 
-                    <div style="display: none;" data-j0-show-when="os:win">
+                    <div style="none;" data-j0-show-when="os:win">
                         <p class="llok-instructions" data-j0-hide-when="image2:loaded">
-                            To capture the secret code: Press Enter in the emulator, 
-                            then press <code>Alt+PrintScreen</code> with the window focused. 
-                            Paste (<code>Ctrl+V</code>) or upload it below.
+                            Para capturar el código secreto: Presioná Enter en el emulador, 
+                            luego presioná <code>Alt+PrintScreen</code> con la ventana enfocada. 
+                            Pegá (<code>Ctrl+V</code>) o subila abajo.
                         </p>
                     </div>
 
                     <div class="llok-instructions-action-block" data-j0-show-when="image2:loaded">
                         <label class="llok-button llok-button-secondary">
-                            <span>Upload another image 2</span>
+                            <span>Subir otra imagen 2</span>
                             <input type="file" accept="image/*" class="llok-file-input" data-llok-hook="file-input-2-alt">
                         </label>
                     </div>
@@ -182,18 +182,18 @@
                 
                 <div class="llok-panel-body" data-llok-hook="dropzone-2">
                     <label class="llok-dropzone" data-j0-hide-when="image2:loaded">
-                        <div style="display: none;" data-j0-show-when="os:mac">
-                            <span class="llok-dropzone-text" style="display: none;" data-j0-show-when="mac-method:drop">Click to browse or drop the second screenshot file here</span>
-                            <span class="llok-dropzone-text" style="display: none;" data-j0-show-when="mac-method:paste">Click to activate, then paste (<code>⌘ V</code>)</span>
+                        <div style="none;" data-j0-show-when="os:mac">
+                            <span class="llok-dropzone-text" style="display: none;" data-j0-show-when="mac-method:drop">Hacé clic para buscar o arrastrá el segundo archivo de captura acá</span>
+                            <span class="llok-dropzone-text" style="display: none;" data-j0-show-when="mac-method:paste">Hacé clic para activar, luego pegá (<code>⌘ V</code>)</span>
                         </div>
-                        <div style="display: none;" data-j0-show-when="os:win">
-                            <span class="llok-dropzone-text">Click to activate. Drop image 2 or paste (<code>Ctrl+V</code>)</span>
+                        <div style="none;" data-j0-show-when="os:win">
+                            <span class="llok-dropzone-text">Hacé clic para activar. Arrastrá la imagen 2 o pegá (<code>Ctrl+V</code>)</span>
                         </div>
                         <input type="file" accept="image/*" class="llok-file-input" data-llok-hook="file-input-2">
                     </label>
 
                     <div class="llok-workspace-area" data-j0-show-when="image2:loaded">
-                        <p class="llok-instructions llok-highlight">This image will use the same drag area as Image 1.</p>
+                        <p class="llok-instructions llok-highlight">Esta imagen usará la misma área de arrastre que la Imagen 1.</p>
                         <div class="llok-canvas-container" data-llok-hook="container-2">
                             <canvas class="llok-source-canvas" data-llok-hook="canvas-2"></canvas>
                             <div class="llok-selection-box llok-ghost-box" data-llok-hook="box-2"></div>
@@ -201,6 +201,10 @@
                     </div>
                 </div>
             </section>
+
+        <section>
+            <a href="https://github.com/sbustelo/lenskey-web">Código Fuente</a> (GitHub, Licencia MIT)
+        </section>
 
         </div>
     </main>

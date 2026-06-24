@@ -1,10 +1,10 @@
 # LensKey Web
 
-An online, zero-dependency static web port of Simon Owen's classic **LensKey** Windows utility. It emulates the physical function of the plastic Lenslok™ security prism, unscrambling on-screen retro graphics patterns to reveal hidden 2-character access codes.
+An online, zero-dependency static web port of Simon Owen's **LensKey** Windows utility. It emulates the physical function of the plastic Lenslok™ security prism, unscrambling on-screen retro graphics patterns to reveal hidden 2-character access codes.
 
 ## The Story Behind the Port
 
-Back in 1986, working on a CZ-Spectrum (a local ZX Spectrum clone), I fell in love with a revolutionary drawing software called **Art Studio**. It introduced me to graphical menus and an undo system long before I ever saw or touched a Macintosh. I spent hundreds of hours drawing pixel art, tile maps, and game scenes inside that grid.
+Back in 1986, working on a CZ-Spectrum (a local ZX Spectrum clone), I fell in love with a revolutionary drawing software called **Art Studio**. It introduced me to graphical menus and an undo system long before I ever saw or touched a Macintosh. I spent hundreds of hours drawing pixel art and even custom fonts with it.
 
 Decades later, wanting to revisit my retro roots and preserve this abandonware era, I faced a massive modern roadblock: I didn't have the [**Lenslok device**](https://en.wikipedia.org/wiki/Lenslok) to start the program!
 
@@ -12,9 +12,9 @@ Simon Owen's native Windows application *LensKey* is the definitive mathematical
 
 ## Architectural Backbone
 
-Instead of falling into messy, coupled state logic or an unmaintainable web of cross-imports, **LensKey Web** is powered by a lightweight, client-side extraction of the **`j0` core engine**. 
+Instead of falling into messy, coupled state logic or an unmaintainable web of cross-imports, **LensKey Web** is powered by a lightweight version of the **`j0` core engine**. 
 
-`j0` is the reactive, decoupled event-driven framework built for **[FlowStyler](https://flowstyler.com)** — the first word processor for Unicode styles. 
+`j0` is the reactive, decoupled event-driven framework I built for **[FlowStyler](https://flowstyler.com)** — the first word processor for Unicode styles. 
 
 By leveraging the `j0` decoupled event bus, UI interactions (like selecting games via native radio buttons, dropping image elements, or changing capture workflows) communicate cleanly across independent view modules without a single direct cross-dependency or inline string injection.
 
@@ -29,7 +29,7 @@ By leveraging the `j0` decoupled event bus, UI interactions (like selecting game
 Since this is a fully client-side application, you can run it locally without configuring servers, builders, or runtime dependencies:
 
 1. Download this repository.
-2. Open `index.html` directly in any standard modern web browser.
+2. Open `index-en.html` directly in any standard modern web browser.
 
 ## Credits & License
 

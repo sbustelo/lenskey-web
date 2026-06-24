@@ -188,6 +188,8 @@ a:hover {
     display: flex;
     flex-direction: column;
     gap: 8px;
+	border-top: 1px solid #666;
+    padding-top: 10px;
 }
 
 .llok-radio-label {
@@ -196,7 +198,9 @@ a:hover {
     display: flex;
     align-items: center;
     gap: 8px;
-    padding: 4px 0;
+	    border-bottom: 1px solid #666;
+    padding: 0px 0 10px;
+
 }
 
 .llok-radio-label input[type="radio"] {
